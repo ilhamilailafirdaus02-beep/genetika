@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)file:///C:/Users/UseR/Downloads/E-Modul_Genetic_Detective_Revisi.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Detective - E-Modul Penyakit Genetik</title>
+<style>
+:root{--navy:#243b6b;--blue:#4776c7;--pale:#edf3ff;--purple:#7562b5;--ink:#26334a;--muted:#66738a;--white:#fff;--line:#dce4f2;--green:#24784e;--red:#b33a4a}
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:var(--ink);font:16px/1.65 Arial,sans-serif}
+header{background:linear-gradient(130deg,#243b6b,#7562b5);color:white;padding:42px 20px;text-align:center}
+header .tag{display:inline-block;border:1px solid #ffffff88;border-radius:30px;padding:5px 13px;font-size:13px}
+header h1{font-size:clamp(30px,6vw,48px);margin:15px 0 5px;line-height:1.15}
+header p{max-width:700px;margin:10px auto;color:#eef2ff}
+.wrap{max-width:1000px;margin:auto;padding:20px}
+.layout{display:grid;grid-template-columns:245px 1fr;gap:20px;align-items:start}
+nav,.panel{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 18px #1c31500a}
+nav{padding:14px;position:sticky;top:12px}
+nav strong{display:block;padding:7px 9px;color:var(--navy)}
+nav button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:10px;border-radius:9px;color:var(--ink);cursor:pointer;font-size:14px}
+nav button:hover,nav button.active{background:var(--pale);color:var(--navy);font-weight:bold}
+main{min-width:0}.panel{padding:25px;margin-bottom:18px}
+section{display:none}section.active{display:block}
+h2{color:var(--navy);margin-top:0;font-size:25px}
+h3{color:var(--purple);margin-bottom:6px}
+.lead{font-size:18px;color:#465674}
+.note{background:#f0f4ff;border-left:4px solid var(--blue);padding:12px 15px;border-radius:8px;margin:15px 0}
+.warning{background:#fff7e8;border-left:4px solid #d69a35;padding:12px 15px;border-radius:8px;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.tile{background:#f7f8fd;border:1px solid var(--line);border-radius:12px;padding:15px}
+.pill{display:inline-block;background:#e8edff;color:#334f91;padding:3px 9px;border-radius:20px;font-size:12px;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{background:#edf2ff;color:var(--navy)}
+button.action{background:var(--blue);color:white;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;font-weight:bold}
+button.action.secondary{background:#e9edfa;color:var(--navy)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.case{border:1px solid var(--line);border-radius:12px;padding:16px;margin:15px 0}
+.option{display:block;border:1px solid var(--line);border-radius:9px;padding:10px;margin:8px 0;cursor:pointer}
+.option:hover{background:#f3f6ff}
+.feedback{padding:12px;border-radius:9px;margin-top:12px;display:none}
+.feedback.good{display:block;background:#e9f7ef;color:#185d3a}
+.feedback.bad{display:block;background:#fff0f1;color:#8b2636}
+.score{font-size:22px;font-weight:bold;color:var(--navy)}
+.small{font-size:13px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:25px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}nav{position:static}nav .navgrid{display:grid;grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">E-MODUL INTERAKTIF • BIOLOGI FASE F</span>
+  <h1>GENETIC DETECTIVE</h1>
+  <p>Mengenal Pola Pewarisan Penyakit Genetik pada Manusia melalui Kasus Sederhana</p>
+  <p class="small" style="color:#e6eaff">Nama penyusun: Zulfa Lailatul Maghfiroh................................ • Kelas: XII SMA/MA</p>
+</header>
+<div class="wrap">
+<div class="layout">
+<nav>
+<strong>DAFTAR ISI</strong>
+<div class="navgrid">
+<button class="" data-page="intro">🏠 Beranda</button>
+<button data-page="guide" class="">📖 Petunjuk</button>
+<button data-page="goals" class="">🎯 CP, TP &amp; ATP</button>
+<button data-page="concept" class="">🧬 Konsep Dasar</button>
+<button data-page="patterns" class="active">🧩 Pola Pewarisan</button>
+<button data-page="examples" class="">🔎 Contoh Penyakit</button>
+<button data-page="game" class="">🎮 Permainan</button>
+<button data-page="evaluation" class="">📝 Evaluasi</button>
+<button data-page="reflection" class="">💭 Refleksi</button>
+<button data-page="references" class="">📚 Referensi</button>
+</div>
+</nav>
+<main>
+<section id="intro" class="">
+<div class="panel">
+<span class="pill">SELAMAT DATANG</span>
+<h2>Selamat datang, Detektif Genetik!</h2>
+<p class="lead">Pernahkah kamu bertanya mengapa suatu kondisi genetik dapat ditemukan pada beberapa anggota keluarga?</p>
+<p>Melalui modul ini, kamu akan mempelajari pengertian penyakit genetik, mengenali pola pewarisannya, dan berlatih menganalisis kasus sederhana. Di akhir pembelajaran, uji kemampuanmu melalui permainan <b>Detektif Genetik</b>.</p>
+<div class="note"><b>Misi pembelajaran:</b> gunakan petunjuk dari kasus dan diagram keluarga untuk mengenali pola pewarisan. Ingat, permainan ini untuk belajar konsep genetika, bukan untuk mendiagnosis seseorang.</div>
+<button class="action" onclick="showPage('guide')">Mulai belajar →</button>
+</div>
+<div class="grid">
+<div class="tile"><h3>🧬 Kenali gen</h3><p>Pelajari hubungan gen, kromosom, dan sifat.</p></div>
+<div class="tile"><h3>🔍 Analisis kasus</h3><p>Amati informasi keluarga secara teliti.</p></div>
+<div class="tile"><h3>🎮 Bermain</h3><p>Tebak pola pewarisan dan dapatkan skor.</p></div>
+<div class="tile"><h3>💡 Refleksi</h3><p>Periksa kembali pemahamanmu.</p></div>
+</div>
+</section>
+
+<section id="guide" class=""><div class="panel">
+<h2>Petunjuk Penggunaan</h2>
+<ol>
+<li>Pilih menu pada daftar isi untuk membuka bagian yang ingin dipelajari.</li>
+<li>Bacalah materi secara berurutan dan perhatikan istilah yang dicetak tebal.</li>
+<li>Amati contoh penyakit dan pola pewarisannya.</li>
+<li>Kerjakan permainan dengan membaca setiap kasus sebelum memilih jawaban.</li>
+<li>Baca umpan balik setelah menjawab agar memahami alasan jawaban.</li>
+<li>Kerjakan evaluasi dan isi refleksi pada bagian akhir.</li>
+</ol>
+<div class="note">Kamu dapat membuka kembali setiap bagian kapan saja dengan memilih menu di sebelah kiri atau bagian atas pada layar ponsel.</div>
+</div></section>
+
+<section id="goals" class=""><div class="panel">
+<h2>Capaian dan Tujuan Pembelajaran</h2>
+<h3>Capaian Pembelajaran (CP)</h3>
+<p>Pada akhir Fase F, peserta didik mampu menerapkan prinsip pewarisan sifat serta mengembangkan keterampilan proses, antara lain mengamati, mempertanyakan, menganalisis informasi, mengevaluasi, dan mengomunikasikan hasil.</p>
+
+<h3>Tujuan Pembelajaran (TP)</h3>
+<ol>
+<li>Menjelaskan pengertian penyakit genetik dan kaitannya dengan variasi atau perubahan materi genetik.</li>
+<li>Membedakan pola pewarisan autosomal dominan, autosomal resesif, dan terpaut kromosom X.</li>
+<li>Mengidentifikasi contoh kondisi genetik berdasarkan pola pewarisannya.</li>
+<li>Menganalisis petunjuk sederhana dari kasus atau silsilah keluarga.</li>
+<li>Mengomunikasikan hasil analisis secara logis dan tidak memberikan stigma.</li>
+</ol>
+<h3>Alur Tujuan Pembelajaran (ATP)</h3>
+<table><tbody><tr><th>Urutan</th><th>Alur pembelajaran</th></tr>
+<tr><td>1</td><td>Memahami gen, kromosom, dan pengertian kondisi genetik.</td></tr>
+<tr><td>2</td><td>Mengenali ciri pola autosomal dominan dan autosomal resesif.</td></tr>
+<tr><td>3</td><td>Mengenali pola pewarisan terpaut kromosom X.</td></tr>
+<tr><td>4</td><td>Menganalisis contoh kasus dan diagram silsilah sederhana.</td></tr>
+<tr><td>5</td><td>Menyampaikan kesimpulan melalui permainan dan evaluasi.</td></tr></tbody></table>
+</div></section>
+
+<section id="concept" class=""><div class="panel">
+<h2>1. Mengenal Penyakit Genetik</h2>
+<p><b>Kondisi atau penyakit genetik</b> adalah kondisi yang berkaitan dengan perubahan atau variasi pada materi genetik, seperti gen atau kromosom. Sebagian kondisi genetik dapat diwariskan dari orang tua kepada anak, sedangkan sebagian lainnya dapat muncul akibat perubahan genetik baru.</p>
+<h3>Hubungan DNA, gen, dan kromosom</h3>
+<div class="grid">
+<div class="tile"><h3>DNA</h3><p>Molekul yang menyimpan informasi genetik makhluk hidup.</p></div>
+<div class="tile"><h3>Gen</h3><p>Bagian DNA yang membawa informasi tertentu dan dapat memengaruhi sifat atau fungsi tubuh.</p></div>
+<div class="tile"><h3>Kromosom</h3><p>Struktur pembawa DNA yang terdapat di dalam sel.</p></div>
+<div class="tile"><h3>Varian gen</h3><p>Perbedaan urutan DNA pada suatu lokasi gen. Dampaknya dapat berbeda-beda.</p></div>
+</div>
+<h3>Bagaimana kondisi genetik diwariskan?</h3>
+<p>Seorang anak menerima materi genetik dari kedua orang tuanya. Kombinasi varian gen yang diterima dapat memengaruhi kemungkinan munculnya suatu kondisi genetik. Pola pewarisan bergantung pada gen yang terlibat dan mekanisme biologisnya.</p>
+<div class="warning"><b>Perlu diingat:</b> tidak semua penyakit merupakan penyakit genetik, dan tidak semua kondisi genetik pasti diwariskan. Faktor lingkungan juga dapat berperan pada banyak kondisi kesehatan.</div>
+</div></section>
+
+<section id="patterns" class="active"><div class="panel">
+<h2>2. Pola Pewarisan Penyakit Genetik</h2>
+<h3>A. Autosomal dominan</h3>
+<p>Pola ini terjadi ketika satu salinan varian gen tertentu pada kromosom autosom sudah cukup untuk meningkatkan kemungkinan munculnya kondisi tersebut. Kondisi dapat terlihat pada beberapa generasi, baik laki-laki maupun perempuan.</p>
+<p><b>Contoh:</b> penyakit Huntington.</p>
+<h3>B. Autosomal resesif</h3>
+<p>Pola ini umumnya terjadi ketika seseorang mewarisi dua salinan varian gen penyebab kondisi, masing-masing dari satu orang tua. Orang yang hanya memiliki satu salinan varian tertentu biasanya disebut pembawa sifat (carrier), dan umumnya tidak menunjukkan kondisi tersebut.</p>
+<p><b>Contoh:</b> talasemia beta.</p>
+<h3>C. Terpaut kromosom X resesif</h3>
+<p>Pola ini melibatkan gen pada kromosom X. Kondisi resesif terpaut X lebih sering tampak pada laki-laki karena laki-laki umumnya memiliki satu kromosom X, sedangkan perempuan umumnya memiliki dua kromosom X. Perempuan dapat menjadi pembawa sifat.</p>
+<p><b>Contoh:</b> hemofilia A dan hemofilia B.</p>
+<table>
+<tbody><tr><th>Pola</th><th>Petunjuk umum</th><th>Contoh</th></tr>
+<tr><td>Autosomal dominan</td><td>Satu salinan varian dapat cukup; dapat tampak lintas generasi.</td><td>Huntington</td></tr>
+<tr><td>Autosomal resesif</td><td>Umumnya memerlukan dua salinan varian; orang tua dapat menjadi carrier.</td><td>Talasemia beta</td></tr>
+<tr><td>Terpaut X resesif</td><td>Melibatkan gen pada kromosom X; lebih sering tampak pada laki-laki.</td><td>Hemofilia A/B</td></tr>
+</tbody></table>
+<div class="note"><b>Ingat:</b> ciri pola pewarisan merupakan petunjuk awal. Penentuan pola yang tepat memerlukan informasi keluarga dan pemeriksaan genetik yang sesuai.</div>
+</div></section>
+
+<section id="examples" class=""><div class="panel">
+<h2>3. Contoh Kondisi Genetik</h2>
+<div class="case"><span class="pill">AUTOSOMAL RESESIF</span><h3>Talasemia beta</h3>
+<p>Talasemia beta merupakan kelainan darah yang berkaitan dengan varian pada gen HBB sehingga produksi rantai beta-globin berkurang atau tidak terbentuk sebagaimana mestinya. Talasemia beta mayor umumnya diwariskan secara autosomal resesif.</p>
+<p><b>Konsep pewarisan:</b> seseorang umumnya mengalami talasemia beta mayor jika mewarisi varian penyebab dari kedua orang tua.</p></div>
+<div class="case"><span class="pill">TERPAUT X RESESIF</span><h3>Hemofilia</h3>
+<p>Hemofilia A dan B merupakan kondisi genetik yang memengaruhi proses pembekuan darah. Hemofilia A berkaitan dengan gen F8, sedangkan hemofilia B berkaitan dengan gen F9. Keduanya umumnya memiliki pola pewarisan resesif terpaut kromosom X.</p>
+<p><b>Konsep pewarisan:</b> ibu pembawa varian dapat menurunkan kromosom X yang membawa varian kepada anaknya.</p></div>
+<div class="case"><span class="pill">AUTOSOMAL DOMINAN</span><h3>Penyakit Huntington</h3>
+<p>Penyakit Huntington merupakan kondisi neurodegeneratif yang berkaitan dengan perubahan jumlah pengulangan CAG pada gen HTT. Pola pewarisannya autosomal dominan.</p>
+<p><b>Konsep pewarisan:</b> satu salinan varian penyebab dapat menimbulkan risiko mengalami kondisi tersebut.</p></div>
+<h3>Bacaan jurnal pendukung</h3>
+<ul>
+<li>Ebrahimi, M., Mohammadi-Asl, J., &amp; Rahim, F. (2021). The worldwide molecular spectrum and distribution of thalassaemia: A systematic review. <i>Annals of Human Biology, 48</i>(4), 307–312. <a href="https://doi.org/10.1080/03014460.2021.1909135" target="_blank" rel="noopener">https://doi.org/10.1080/03014460.2021.1909135</a></li>
+<li>Harteveld, C. L., et al. (2022). The hemoglobinopathies, molecular disease mechanisms and diagnostics. <i>International Journal of Laboratory Hematology, 44</i>(Suppl. 1), 28–36. <a href="https://doi.org/10.1111/ijlh.13885" target="_blank" rel="noopener">https://doi.org/10.1111/ijlh.13885</a></li>
+<li>Gusella, J. F., Lee, J.-M., &amp; MacDonald, M. E. (2021). Huntington's disease: Nearly four decades of human molecular genetics. <i>Human Molecular Genetics, 30</i>(R2), R254–R263. <a href="https://doi.org/10.1093/hmg/ddab170" target="_blank" rel="noopener">https://doi.org/10.1093/hmg/ddab170</a></li>
+<li>Bennett, R. L. (2012). The family medical history as a tool in preconception consultation. <i>Journal of Community Genetics, 3</i>(3), 175–183. <a href="https://doi.org/10.1007/s12687-012-0107-z" target="_blank" rel="noopener">https://doi.org/10.1007/s12687-012-0107-z</a></li>
+<li>Alvarez Perez, A. B., Cernach, M. C. S. P., &amp; Migliavacca, M. P. (2026). Genetic counseling. <i>Current Treatment Options in Pediatrics, 14</i>, Article 23. <a href="https://doi.org/10.1007/s40124-026-00395-9" target="_blank" rel="noopener">https://doi.org/10.1007/s40124-026-00395-9</a></li>
+</ul>
+<div class="warning"><b>Etika dan kepedulian:</b> seseorang tidak boleh dinilai atau didiskriminasi berdasarkan kondisi genetiknya. Informasi genetik bersifat pribadi. Konseling dan pemeriksaan genetik harus dilakukan dengan tenaga kesehatan yang kompeten.</div>
+</div></section>
+
+<section id="game" class=""><div class="panel">
+<h2>🎮 Permainan: Detektif Genetik</h2>
+<p>Baca setiap kasus, pilih pola pewarisan yang paling sesuai, lalu tekan tombol periksa. Ada 5 kasus latihan.</p>
+<div class="score">Skor: <span id="score">0</span> / 5</div>
+<div class="small" id="progress">Kasus 1 dari 5</div>
+<div class="case" id="gamecase"><h3 id="caseTitle">Kasus 1 — Riwayat keluarga</h3><p id="caseText">Dalam sebuah ilustrasi keluarga, suatu kondisi tampak pada beberapa generasi berturut-turut. Laki-laki dan perempuan dapat mengalaminya. Satu salinan varian gen pada autosom dapat cukup untuk menyebabkan kondisi. Pola apakah yang paling sesuai?</p><div id="options"><label class="option"><input type="radio" name="answer" value="0"> A. Autosomal dominan</label><label class="option"><input type="radio" name="answer" value="1"> B. Autosomal resesif</label><label class="option"><input type="radio" name="answer" value="2"> C. Terpaut X resesif</label><label class="option"><input type="radio" name="answer" value="3"> D. Terpaut Y</label></div><button class="action" id="checkBtn" onclick="checkAnswer()" style="display: inline-block;">Periksa jawaban</button><div id="feedback" class="feedback" style="display: none;"></div><button class="action secondary" id="nextBtn" onclick="nextCase()" style="display:none;margin-top:12px">Kasus berikutnya →</button></div>
+<button class="action secondary" onclick="resetGame()">Ulangi permainan</button>
+</div></section>
+
+<section id="evaluation" class=""><div class="panel">
+<h2>4. Evaluasi Pembelajaran</h2>
+<p>Jawablah pertanyaan berikut secara mandiri.</p>
+<ol>
+<li>Apa yang dimaksud dengan kondisi atau penyakit genetik?</li>
+<li>Jelaskan perbedaan pola autosomal dominan dan autosomal resesif.</li>
+<li>Mengapa hemofilia A dan B digolongkan sebagai kondisi resesif terpaut kromosom X?</li>
+<li>Talasemia beta mayor umumnya memiliki pola pewarisan apa? Jelaskan secara singkat.</li>
+<li>Mengapa riwayat keluarga saja tidak selalu cukup untuk memastikan diagnosis suatu kondisi genetik?</li>
+</ol>
+<h3>Pedoman penilaian</h3>
+<table><tbody><tr><th>Aspek</th><th>Skor maksimal</th></tr>
+<tr><td>Ketepatan konsep</td><td>40</td></tr><tr><td>Kelengkapan penjelasan</td><td>30</td></tr><tr><td>Alasan ilmiah</td><td>20</td></tr><tr><td>Kejelasan jawaban</td><td>10</td></tr><tr><th>Total</th><th>100</th></tr></tbody></table>
+</div></section>
+
+<section id="reflection" class=""><div class="panel">
+<h2>5. Refleksi Peserta Didik</h2>
+<p>Renungkan pengalaman belajarmu dengan menjawab pertanyaan berikut di buku catatan.</p>
+<ol>
+<li>Konsep apa yang paling mudah saya pahami?</li>
+<li>Bagian mana yang masih membingungkan?</li>
+<li>Bagaimana permainan Detektif Genetik membantu saya memahami pola pewarisan?</li>
+<li>Mengapa kita harus menghargai privasi dan menghindari stigma terhadap orang dengan kondisi genetik?</li>
+</ol>
+<div class="note">Setelah selesai, pelajari kembali bagian yang belum kamu pahami dan diskusikan dengan guru.</div>
+</div></section>
+
+<section id="references" class=""><div class="panel">
+<h2>Daftar Pustaka dan Sumber Belajar</h2>
+<ul>
+<li>National Human Genome Research Institute. <i>Genetic Disorders.</i> <a href="https://www.genome.gov/For-Patients-and-Families/Genetic-Disorders" target="_blank" rel="noopener">genome.gov</a></li>
+<li>MedlinePlus Genetics. <i>What are the different ways a genetic condition can be inherited?</i> <a href="https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/" target="_blank" rel="noopener">medlineplus.gov</a></li>
+<li>MedlinePlus Genetics. <i>Hemophilia.</i> <a href="https://medlineplus.gov/genetics/condition/hemophilia/" target="_blank" rel="noopener">medlineplus.gov</a></li>
+<li>MedlinePlus Genetics. <i>Thalassemia.</i> <a href="https://medlineplus.gov/genetics/condition/thalassemia/" target="_blank" rel="noopener">medlineplus.gov</a></li>
+<li>MedlinePlus Genetics. <i>Huntington disease.</i> <a href="https://medlineplus.gov/genetics/condition/huntington-disease/" target="_blank" rel="noopener">medlineplus.gov</a></li>
+<li>Kementerian Pendidikan Dasar dan Menengah. Dokumen Capaian Pembelajaran Biologi Fase F Kurikulum Merdeka.</li>
+<li>Ebrahimi, M., Mohammadi-Asl, J., &amp; Rahim, F. (2021). The worldwide molecular spectrum and distribution of thalassaemia: A systematic review. <i>Annals of Human Biology, 48</i>(4), 307–312. <a href="https://doi.org/10.1080/03014460.2021.1909135" target="_blank" rel="noopener">DOI</a>.</li>
+<li>Harteveld, C. L., et al. (2022). The hemoglobinopathies, molecular disease mechanisms and diagnostics. <i>International Journal of Laboratory Hematology, 44</i>(Suppl. 1), 28–36. <a href="https://doi.org/10.1111/ijlh.13885" target="_blank" rel="noopener">DOI</a>.</li>
+<li>Gusella, J. F., Lee, J.-M., &amp; MacDonald, M. E. (2021). Huntington's disease: Nearly four decades of human molecular genetics. <i>Human Molecular Genetics, 30</i>(R2), R254–R263. <a href="https://doi.org/10.1093/hmg/ddab170" target="_blank" rel="noopener">DOI</a>.</li>
+<li>Bennett, R. L. (2012). The family medical history as a tool in preconception consultation. <i>Journal of Community Genetics, 3</i>(3), 175–183. <a href="https://doi.org/10.1007/s12687-012-0107-z" target="_blank" rel="noopener">DOI</a>.</li>
+<li>Alvarez Perez, A. B., Cernach, M. C. S. P., &amp; Migliavacca, M. P. (2026). Genetic counseling. <i>Current Treatment Options in Pediatrics, 14</i>, Article 23. <a href="https://doi.org/10.1007/s40124-026-00395-9" target="_blank" rel="noopener">DOI</a>.</li>
+</ul>
+</div></section>
+</main>
+</div>
+</div>
+<footer>GENETIC DETECTIVE • E-Modul Pembelajaran Biologi • Belajar genetika dengan kritis dan berempati</footer>
+<script>
+const pages=[...document.querySelectorAll('main section')];
+function showPage(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+const cases=[
+{title:"Kasus 1 — Riwayat keluarga",text:"Dalam sebuah ilustrasi keluarga, suatu kondisi tampak pada beberapa generasi berturut-turut. Laki-laki dan perempuan dapat mengalaminya. Satu salinan varian gen pada autosom dapat cukup untuk menyebabkan kondisi. Pola apakah yang paling sesuai?",opts:["Autosomal dominan","Autosomal resesif","Terpaut X resesif","Terpaut Y"],a:0,why:"Petunjuk utamanya adalah satu salinan varian pada autosom dapat cukup dan kondisi dapat muncul lintas generasi. Ini sesuai pola autosomal dominan."},
+{title:"Kasus 2 — Kedua orang tua carrier",text:"Dalam contoh pembelajaran talasemia beta, kedua orang tua merupakan pembawa satu varian gen penyebab. Anak yang mengalami talasemia beta mayor umumnya menerima varian penyebab dari kedua orang tua. Pola apakah ini?",opts:["Autosomal dominan","Autosomal resesif","Terpaut X dominan","Terpaut Y"],a:1,why:"Talasemia beta mayor umumnya diwariskan secara autosomal resesif. Kondisi muncul ketika anak mewarisi varian penyebab dari kedua orang tua."},
+{title:"Kasus 3 — Hemofilia",text:"Sebuah kasus pembelajaran menjelaskan kondisi yang berkaitan dengan gen F8 pada kromosom X. Kondisi ini lebih sering tampak pada laki-laki dan dapat diturunkan oleh ibu pembawa varian. Pola apakah yang sesuai?",opts:["Autosomal dominan","Autosomal resesif","Terpaut X resesif","Terpaut Y"],a:2,why:"Hemofilia A berkaitan dengan gen F8 pada kromosom X dan umumnya memiliki pola pewarisan resesif terpaut X."},
+{title:"Kasus 4 — Penyakit Huntington",text:"Suatu kondisi neurodegeneratif berkaitan dengan gen HTT. Satu salinan varian penyebab pada kromosom autosom dapat menimbulkan kondisi. Pola pewarisan apakah yang sesuai?",opts:["Autosomal dominan","Autosomal resesif","Terpaut X resesif","Terpaut Y"],a:0,why:"Penyakit Huntington memiliki pola pewarisan autosomal dominan."},
+{title:"Kasus 5 — Menafsirkan pola",text:"Dalam suatu pola resesif terpaut X, seorang ibu membawa satu varian pada salah satu kromosom X. Ayah tidak memiliki varian tersebut. Mengapa anak laki-laki dapat berpeluang mengalami kondisi?",opts:["Anak laki-laki menerima kromosom Y dari ibu","Anak laki-laki menerima satu kromosom X dari ibu","Semua anak pasti mengalami kondisi","Kondisi selalu diwariskan ayah kepada anak laki-laki"],a:1,why:"Anak laki-laki umumnya menerima kromosom X dari ibu dan Y dari ayah. Jika kromosom X yang diwarisi membawa varian penyebab kondisi resesif terpaut X, anak dapat mengalami kondisi tersebut."}
+];
+let index=0,score=0,answered=false;
+function renderCase(){const c=cases[index];document.getElementById('caseTitle').textContent=c.title;document.getElementById('caseText').textContent=c.text;document.getElementById('progress').textContent=`Kasus ${index+1} dari ${cases.length}`;document.getElementById('options').innerHTML=c.opts.map((o,i)=>`<label class="option"><input type="radio" name="answer" value="${i}"> ${String.fromCharCode(65+i)}. ${o}</label>`).join('');document.getElementById('feedback').className='feedback';document.getElementById('feedback').style.display='none';document.getElementById('feedback').textContent='';document.getElementById('checkBtn').style.display='inline-block';document.getElementById('nextBtn').style.display='none';answered=false;}
+function checkAnswer(){if(answered)return;const chosen=document.querySelector('input[name="answer"]:checked');if(!chosen){alert('Pilih salah satu jawaban terlebih dahulu.');return;}answered=true;const c=cases[index],ok=Number(chosen.value)===c.a;if(ok)score++;document.getElementById('score').textContent=score;const f=document.getElementById('feedback');f.className='feedback '+(ok?'good':'bad');f.style.display='block';f.innerHTML=(ok?'<b>Benar!</b> ':'<b>Belum tepat.</b> Jawaban yang benar: '+String.fromCharCode(65+c.a)+'. '+c.opts[c.a]+'. ')+c.why;document.getElementById('checkBtn').style.display='none';document.getElementById('nextBtn').style.display='inline-block';document.getElementById('nextBtn').textContent=index===cases.length-1?'Lihat hasil akhir':'Kasus berikutnya →';}
+function nextCase(){if(index<cases.length-1){index++;renderCase();}else{document.getElementById('gamecase').innerHTML=`<h3>Permainan selesai!</h3><p class="score">Skor akhir: ${score} / ${cases.length}</p><p>${score===5?'Hebat! Semua kasus berhasil kamu analisis.':score>=3?'Bagus! Pelajari kembali pembahasan untuk meningkatkan pemahaman.':'Terus berlatih. Baca kembali materi pola pewarisan, lalu coba lagi.'}</p><button class="action" onclick="resetGame()">Main lagi</button>`;}}
+function resetGame(){index=0;score=0;document.getElementById('score').textContent=score;document.getElementById('gamecase').innerHTML='<h3 id="caseTitle"></h3><p id="caseText"></p><div id="options"></div><button class="action" id="checkBtn" onclick="checkAnswer()">Periksa jawaban</button><div id="feedback" class="feedback"></div><button class="action secondary" id="nextBtn" onclick="nextCase()" style="display:none;margin-top:12px">Kasus berikutnya →</button>';renderCase();}
+renderCase();
+</script>
+
+</body></html>
