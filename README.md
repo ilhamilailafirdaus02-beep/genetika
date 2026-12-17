@@ -1,0 +1,2 @@
+# genetika
+genetikakuu
